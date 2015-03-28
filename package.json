@@ -1,0 +1,19 @@
+{
+  "name": "living-portraits",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tomchambers2/living-portraits.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tomchambers2/living-portraits/issues"
+  },
+  "homepage": "https://github.com/tomchambers2/living-portraits"
+}

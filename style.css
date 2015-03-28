@@ -6,11 +6,20 @@ html, body {
 	font-family: 'Open Sans', sans-serif;
 }
 
+.disabled {
+	color: #aaa;
+}
+
+#matt, #michael, #david {
+	transition: color 1s;
+}
+
 
 h1 {
 	padding-bottom: 1em;
 	margin: 0;
 }
+
 p {
 	padding-bottom: 1.8em;
 	margin: 0;
@@ -18,10 +27,10 @@ p {
 }
 
 .left {
-	height: 100%;
+	height: 80%;
 	width: 40%;
 	float: left;
-	padding: 5%;
+	padding: 5% 5%;
 }
 
 .right {
